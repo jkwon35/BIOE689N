@@ -1,0 +1,8 @@
+NKI_BIDS/
+NKI_XCP-D/
+data/
+nki_share/
+*.zip
+*.npy
+candidates.csv
+__pycache__/
